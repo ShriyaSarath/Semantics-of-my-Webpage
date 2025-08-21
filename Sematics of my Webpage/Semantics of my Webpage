@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>New Born Babies</title>
+    </head>
+    <body>
+    <h1>Navigational Links</h1>
+    <header>
+        <nav>
+        <ul>
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Contact Us</li>
+        </ul>
+        </nav>
+    </header>
+    <section>
+        <article>
+            Newborn babies require constant care, feeding, and attention, as they are completely dependent on their caregivers for survival. They are learning and developing rapidly through their senses and have specific physical characteristics, such as soft spots on their head, known as fontanels. Communication is through crying and gestures, and a baby's well-being is linked to a safe and stimulating environment where their needs are consistently met.
+        </article>
+    </section>
+    <figure>
+        <img src="baby-8056153_1280.jpg" height="400px" width="400px" type="image.jpg">
+        <video controls>
+            <source src="170134-842720330_small.mp4" height="400px" width="400px" video="mp4">
+        </video>
+     </figure>
+     <footer>
+        <p>All Rights Reserved By Shriya</p>
+     </footer>
+    </body>
+</html>
